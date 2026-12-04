@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en-US" data-mode="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>eigen layer deposit not showing after confirmed transaction</title>
+<meta name="description" content="Find a confirmed eigen layer deposit by checking whether it was an approval or deposit, then tracing its network, credited staker and strategy shares.">
+<link rel="canonical" href="https://newscryptoworld.github.io/eigen-layer-deposit-mismatch-tracing-steth-shares/">
+<meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">
+<meta name="theme-color" content="#17131b">
+<meta name="author" content="Crypto Record Editorial"><meta property="og:type" content="article">
+<meta property="og:site_name" content="Crypto Record">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Eigen layer deposit mismatch: tracing stETH shares">
+<meta property="og:description" content="Find a confirmed eigen layer deposit by checking whether it was an approval or deposit, then tracing its network, credited staker and strategy shares.">
+<meta property="og:url" content="https://newscryptoworld.github.io/eigen-layer-deposit-mismatch-tracing-steth-shares/">
+<meta property="og:image" content="https://newscryptoworld.github.io/assets/covers/eigen-layer-deposit-mismatch-tracing-steth-shares-og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Eigen layer deposit mismatch: tracing stETH shares"><meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Eigen layer deposit mismatch: tracing stETH shares">
+<meta name="twitter:description" content="Find a confirmed eigen layer deposit by checking whether it was an approval or deposit, then tracing its network, credited staker and strategy shares.">
+<meta property="article:published_time" content="2026-12-04T21:24:39+00:00">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&amp;family=Geist+Mono:wght@400;500;600&amp;display=swap">
+<link rel="stylesheet" href="/assets/s81fa52dae9.css">
+<link rel="icon" href="/assets/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="Crypto Record" href="/feed.xml"><script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://newscryptoworld.github.io/eigen-layer-deposit-mismatch-tracing-steth-shares/#webpage",
+      "url": "https://newscryptoworld.github.io/eigen-layer-deposit-mismatch-tracing-steth-shares/",
+      "name": "eigen layer deposit not showing after confirmed transaction",
+      "isPartOf": {
+        "@id": "https://newscryptoworld.github.io/#website"
+      },
+      "inLanguage": "en-US"
+    },
+    {
+      "@type": "Article",
+      "@id": "https://newscryptoworld.github.io/eigen-layer-deposit-mismatch-tracing-steth-shares/#article",
+      "headline": "Eigen layer deposit mismatch: tracing stETH shares",
+      "isAccessibleForFree": true,
+      "description": "Find a confirmed eigen layer deposit by checking whether it was an approval or deposit, then tracing its network, credited staker and strategy shares.",
+      "datePublished": "2026-12-04T21:24:39+00:00",
+      "dateModified": "2026-12-04T21:24:39+00:00",
+      "url": "https://newscryptoworld.github.io/eigen-layer-deposit-mismatch-tracing-steth-shares/",
+      "mainEntityOfPage": {
+        "@id": "https://newscryptoworld.github.io/eigen-layer-deposit-mismatch-tracing-steth-shares/#webpage"
+      },
+      "inLanguage": "en-US",
+      "author": {
+        "@id": "https://newscryptoworld.github.io/#org"
+      },
+      "publisher": {
+        "@id": "https://newscryptoworld.github.io/#org"
+      },
+      "wordCount": 603,
+      "image": [
+        {
+          "@type": "ImageObject",
+          "url": "https://newscryptoworld.github.io/assets/covers/eigen-layer-deposit-mismatch-tracing-steth-shares-16x9.jpg",
+          "width": 1200,
+          "height": 675
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://newscryptoworld.github.io/assets/covers/eigen-layer-deposit-mismatch-tracing-steth-shares-4x3.jpg",
+          "width": 1200,
+          "height": 900
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://newscryptoworld.github.io/assets/covers/eigen-layer-deposit-mismatch-tracing-steth-shares-1x1.jpg",
+          "width": 1200,
+          "height": 1200
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://newscryptoworld.github.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Eigen layer deposit mismatch: tracing stETH shares",
+          "item": "https://newscryptoworld.github.io/eigen-layer-deposit-mismatch-tracing-steth-shares/"
+        }
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://newscryptoworld.github.io/#org",
+      "name": "Crypto Record",
+      "url": "https://newscryptoworld.github.io/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://newscryptoworld.github.io/assets/apple-touch-icon.png"
+      },
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://newscryptoworld.github.io/assets/og.jpg",
+        "width": 1200,
+        "height": 630
+      },
+      "publishingPrinciples": "https://newscryptoworld.github.io/editorial-policy/"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://newscryptoworld.github.io/#website",
+      "name": "Crypto Record",
+      "url": "https://newscryptoworld.github.io/",
+      "publisher": {
+        "@id": "https://newscryptoworld.github.io/#org"
+      },
+      "inLanguage": "en-US",
+      "description": "Crypto Record reports news on Bitcoin, Ethereum, Solana, DeFi protocols, exchanges, stablecoins, regulation and network upgrades across the crypto market."
+    }
+  ]
+}
+</script>
+</head>
+<body data-page="post">
+<a class="s9e43d8a" href="#main">Skip to content</a>
+<header class="s9fcc171">
+  <div class="s1a1f8a9 s8459af5">
+    <a class="s9575b21" href="/">Crypto Record</a>
+    <p class="s888dd1a">Crypto news across every chain</p>
+  </div>
+</header>
+
+<main id="main">
+<div class="s1a1f8a9 s48acf5d">
+  <article class="sd341993">
+    <div class="s8e49568">
+      <p class="s9a9fd2c"><span class="s510c5e3">2026-12-04 21:24 UTC</span><span class="s73262ce">6a0410</span></p>
+      <h1 class="s3543549">Eigen layer deposit mismatch: tracing stETH shares</h1>
+<p class="s09cc4bc">Find a confirmed eigen layer deposit by checking whether it was an approval or deposit, then tracing its network, credited staker and strategy shares.</p>      <p class="s36b51e3"><span class="s06f7245">Crypto Record Editorial</span><time datetime="2026-12-04T21:24:39+00:00">Dec 4, 2026 · 21:24 UTC</time><span>4 min read</span></p>
+    </div>
+    <figure class="sad7290f"><img width="1200" height="630" fetchpriority="high" class="s6e4f956" src="/assets/covers/eigen-layer-deposit-mismatch-tracing-steth-shares.jpg" alt="Eigen layer deposit mismatch: tracing stETH shares"></figure>
+    <div class="s4cae579"><p>Eigen layer deposits are tracked by the staker and strategy that receive the deposit, so a confirmed transaction can exist while the dashboard shows an empty balance. Start with the transaction receipt and decoded action, then identify the network, credited staker and strategy; recorded shares point to the position. The <a href="https://eigen-layer.app" rel="noopener">eigen layer tutorial</a> walks you through tracing a confirmed deposit from its receipt to the credited position.</p>
+<h2>A confirmed receipt may record only stETH approval</h2>
+<p>A transaction receipt confirms that a transaction succeeded, but the decoded action tells you whether it deposited stETH. An approval authorizes a contract to spend tokens; it does not make the separate deposit call. This is a common reason a wallet shows a confirmed transaction while the restaking dashboard remains empty.</p>
+<p>Open the transaction hash in a block explorer. Read the receipt status and decoded action. If the action is token approval, the deposit is still unfinished: submit the deposit action separately, then inspect that transaction’s receipt. If the receipt belongs to a deposit, continue tracing its destination rather than treating the balance as lost.</p>
+<p>For a stETH deposit, the key route runs through StrategyManager, the contract that records deposits into a strategy, an accounting pool for a particular asset. A signed deposit can credit a staker other than the transaction sender. For example, a transaction sent by wallet A may name wallet B as the beneficiary. The sender’s dashboard can stay empty while wallet B holds the position.</p>
+<p>Use these receipt details to locate where the deposit went:</p>
+<ul>
+<li>Network identifies the chain on which the transaction occurred; a position on another network will not appear in the selected network’s view.</li>
+<li>Credited staker identifies the account whose deposit is recorded; check the signed beneficiary as well as the sender.</li>
+<li>Strategy identifies the pool receiving the stETH; compare it with the strategy shown in the portfolio.</li>
+</ul>
+<h2>Recorded strategy shares identify the position</h2>
+<p>The stakerDepositShares record shows the shares credited to a staker in a strategy. Shares are accounting units, so their token value follows the strategy’s exchange rate and may not match the original deposit as a fixed share count. A nonzero record for the credited staker and strategy is evidence that the deposit reached the ledger, even when the dashboard has not indexed it yet.</p>
+<p>Suppose a receipt shows a successful stETH deposit on the right network, but the connected wallet is the sender and the signed beneficiary is a second wallet. Before checking, the dashboard appears empty. After connecting the beneficiary account and refreshing, the recorded shares can appear in that account’s portfolio. The deposit itself has not changed; the account used to view it has.</p>
+<p>Reconnect the credited staker and refresh the dashboard when shares are recorded. If the ledger has shares but the portfolio remains empty, send official support the public transaction hash, network, credited staker and strategy. If there is no deposit action and no share record, the confirmed approval is the identified issue; the next step is to submit the intended deposit.</p>
+<h2>Withdrawal access after delisting or escrow</h2>
+<h3>Can I withdraw from a delisted strategy?</h3>
+<p>Removing deposit eligibility alone preserves access to withdraw existing shares. Delisting stops new deposits into that strategy; by itself, it does not erase the position or remove withdrawal access.</p>
+<h3>Why are tokens missing after withdrawal escrow ends?</h3>
+<p>Escrow expiry does not return tokens automatically. A separate withdrawal completion transaction is still required to release the underlying tokens.</p>
+<p>For a transaction involving a native staking proof rather than an stETH strategy deposit, route the issue through the native proof process; the StrategyManager share check applies to the restaking deposit.</p></div>
+  </article>
+  <aside class="s27e44d1">
+    <h2 class="sa1db085">Related stories</h2>
+    <ul class="s591294b">
+      <li class="s6b549f7"><a href="/how-to-test-manta-bridge-with-a-round-trip-transfer/">How to Test Manta Bridge With a Round Trip Transfer</a></li>
+      <li class="s6b549f7"><a href="/non-custodial-tron-swap-vs-custodial-service-who-controls-funds/">Non-custodial TRON swap vs custodial service: who controls funds?</a></li>
+      <li class="s6b549f7"><a href="/layerzeros-atlas-trading-engine-goes-live-after-two-day-delay/">LayerZero’s ATLAS Trading Engine Goes Live After Two-Day Delay</a></li>
+      <li class="s6b549f7"><a href="/can-usdt-be-sent-without-tron-energy/">Can USDT be sent without TRON Energy?</a></li>
+    </ul>
+  </aside>
+</div>
+</main>
+
+<footer class="s0ee839a">
+  <div class="s1a1f8a9 s4261b21">
+    <div class="se15a721">
+      <p class="saa1fdb2">Crypto Record</p>
+      <nav class="sd1f22b1" aria-label="Site">
+        <ul>
+          <li><a href="/">Home</a></li>
+          <li><a href="/about/">Masthead</a></li>
+          <li><a href="/privacy/">Privacy &amp; terms</a></li>
+          <li><a href="/archive/">All articles</a></li>
+          <li><a href="/editorial-policy/">Editorial policy</a></li>
+        </ul>
+      </nav>
+    </div>
+    <p class="s909df4b">Independent crypto coverage, for information only.</p>
+    <p class="s1bc00f0">© 2026 Crypto Record</p>
+  </div>
+</footer>
+</body>
+</html>
